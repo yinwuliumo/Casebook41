@@ -1,0 +1,67 @@
+Casebook 41（41号卷宗）使用许可与版权声明
+Copyright (c) 2026 音无六墨 (yinwuliumo). All Rights Reserved.
+
+================================================================
+中文说明
+================================================================
+
+1. 版权与免费使用
+   本作品（包括但不限于插件二进制文件 Casebook41.dll、内嵌美术资源、
+   卸载脚本及配套说明文档）由作者保留所有权利（All Rights Reserved）。
+   作者授予个人玩家免费的、非排他性的、不可转让的许可，仅限用于个人
+   《极乐迪斯科：最终剪辑版》游戏体验。本 Mod 永久免费，无任何付费墙。
+
+2. 严禁倒卖与未经授权的二次分发
+   未经作者书面授权，禁止任何个人、组织或平台从事以下行为：
+   - 以任何形式出售、付费提供下载、通过会员/积分/赞助墙/捆绑商品等
+     方式对本 Mod 进行直接或变相收费；
+   - 将本 Mod 安装包或插件文件重新打包、镜像转载或二次上传至其他网站、
+     网盘、电商平台或资源站；
+   - 冒充作者名义发布，或修改、移除本版权声明及官方免费提示后再次分发。
+   如您是通过付费渠道获取本 Mod，即属于遭遇倒卖受骗，请立即申请退款
+   并向对应平台举报。
+
+3. 非官方作品与免责声明
+   本 Mod 为玩家非官方自制作品，与 ZA/UM 或原游戏发行方无任何关联。
+   本软件按“现状（AS IS）”提供，不作任何明示或暗示的担保。使用前请
+   自行备份重要游戏存档。
+
+4. 第三方授权说明
+   本作品包含或参考了采用 MIT 许可的第三方组件（NonVisualCalculus），
+   其完整版权与许可文本见 licenses/NonVisualCalculus-MIT.txt。
+   该 MIT 许可仅适用于其中列明的第三方作品，不适用于 Casebook 41
+   的其余部分，亦不构成对本项目的开源或再分发授权。
+
+================================================================
+English License Notice
+================================================================
+
+1. Copyright & Free Personal Use
+   Casebook 41 (including Casebook41.dll, embedded artwork, uninstaller
+   script, and documentation) is Copyright (c) 2026 yinwuliumo.
+   All Rights Reserved.
+   You are granted a free, non-exclusive, non-transferable license to
+   download and use this mod strictly for personal, non-commercial
+   gameplay with Disco Elysium: The Final Cut. This mod is free with no
+   paywalls.
+
+2. No Commercial Use or Unauthorized Redistribution
+   Without prior written permission from the author, you may NOT:
+   - sell, charge for, paywall, or commercially bundle this mod (including
+     via paid downloads, memberships, points, or storefront listings);
+   - reupload, mirror, repackage, or redistribute this mod or its files
+     on third-party sites, file hosts, or marketplaces;
+   - impersonate the author or remove/alter this copyright notice.
+   If you paid to obtain this mod, you have been scammed by an unauthorized
+   reseller—please request a refund and report the listing.
+
+3. Disclaimer
+   This is an unofficial fan-made mod and is not affiliated with or
+   endorsed by ZA/UM. Provided "AS IS" without warranty of any kind.
+   Always keep separate backups of important game saves.
+
+4. Third-Party Attribution
+   Third-party MIT attribution for NonVisualCalculus is included in
+   licenses/NonVisualCalculus-MIT.txt. That MIT license applies solely to
+   the named third-party work and does not grant open-source or
+   redistribution rights for Casebook 41 as a whole.
